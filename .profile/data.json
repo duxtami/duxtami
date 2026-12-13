@@ -1,13 +1,13 @@
 {
- "key": "943012fc",
- "stars": 5198,
- "contributions": 2591,
+ "key": "17458987",
+ "stars": 5364,
+ "contributions": 2592,
  "repos": 9,
- "followers": 48,
+ "followers": 49,
  "languages": [
   [
    "Kotlin",
-   14828183
+   14840030
   ],
   [
    "TypeScript",
@@ -125,7 +125,7 @@
   ],
   [
    {
-    "c": 3,
+    "c": 4,
     "day": 13,
     "today": true,
     "date": "2026-12-13"
@@ -148,7 +148,7 @@
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "text": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "fork": false,
-   "stars": 5163,
+   "stars": 5329,
    "language": "Kotlin",
    "topics": [
     "foss",
@@ -287,7 +287,7 @@
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "text": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "fork": false,
-   "stars": 5163,
+   "stars": 5329,
    "language": "Kotlin",
    "topics": [
     "foss",
@@ -1762,7 +1762,7 @@
   },
   {
    "date": "2026-12-13",
-   "c": 3
+   "c": 4
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "key": "cfe64082",
- "stars": 7266,
- "contributions": 2720,
+ "key": "d3f24667",
+ "stars": 7303,
+ "contributions": 2732,
  "repos": 11,
  "followers": 51,
  "languages": [
   [
    "Kotlin",
-   15430909
+   15453338
   ],
   [
    "TypeScript",
@@ -137,7 +137,7 @@
     "date": "2026-12-21"
    },
    {
-    "c": 0,
+    "c": 12,
     "day": 22,
     "today": true,
     "date": "2026-12-22"
@@ -149,7 +149,7 @@
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 7,
   "longest": 68
  },
  "pins": [
@@ -158,7 +158,7 @@
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "text": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "fork": false,
-   "stars": 7230,
+   "stars": 7264,
    "language": "Kotlin",
    "topics": [
     "foss",
@@ -239,6 +239,26 @@
    "topics": []
   },
   {
+   "name": "Rapleify",
+   "url": "https://github.com/duxtami/Rapleify",
+   "text": "Turn 5G+ into clean 5G on Android — no root, no LSPosed, just Shizuku. Minimal status bar customization",
+   "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": [
+    "5g",
+    "android",
+    "carrier-config",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "no-root",
+    "nothing-os",
+    "shizuku",
+    "status-bar"
+   ]
+  },
+  {
    "name": "LastTrack",
    "url": "https://github.com/duxtami/LastTrack",
    "text": "",
@@ -275,15 +295,6 @@
    "topics": []
   },
   {
-   "name": "Rapleify",
-   "url": "https://github.com/duxtami/Rapleify",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
    "name": "ai-videos-colab-studio",
    "url": "https://github.com/duxtami/ai-videos-colab-studio",
    "text": "Headless Blender Cycles GPU + Sarvam/Edge-TTS + Captions studio for Google Colab",
@@ -315,7 +326,7 @@
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "text": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "fork": false,
-   "stars": 7230,
+   "stars": 7264,
    "language": "Kotlin",
    "topics": [
     "foss",
@@ -1798,7 +1809,7 @@
   },
   {
    "date": "2026-12-22",
-   "c": 0
+   "c": 12
   }
  ]
 }

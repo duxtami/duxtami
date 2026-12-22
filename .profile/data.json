@@ -1,9 +1,9 @@
 {
- "key": "bac04f00",
- "stars": 7363,
+ "key": "9f234dc7",
+ "stars": 7397,
  "contributions": 2733,
  "repos": 11,
- "followers": 51,
+ "followers": 52,
  "languages": [
   [
    "Kotlin",
@@ -158,7 +158,7 @@
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "text": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "fork": false,
-   "stars": 7322,
+   "stars": 7353,
    "language": "Kotlin",
    "topics": [
     "foss",
@@ -243,7 +243,7 @@
    "url": "https://github.com/duxtami/Rapleify",
    "text": "Turn 5G+ into clean 5G on Android — no root, no LSPosed, just Shizuku. Minimal status bar customization",
    "fork": false,
-   "stars": 5,
+   "stars": 8,
    "language": "Kotlin",
    "topics": [
     "5g",
@@ -326,7 +326,7 @@
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "text": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "fork": false,
-   "stars": 7322,
+   "stars": 7353,
    "language": "Kotlin",
    "topics": [
     "foss",

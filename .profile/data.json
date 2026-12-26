@@ -1,13 +1,13 @@
 {
- "key": "853eaa55",
- "stars": 7928,
- "contributions": 2944,
+ "key": "80198178",
+ "stars": 7973,
+ "contributions": 2952,
  "repos": 11,
  "followers": 53,
  "languages": [
   [
    "Kotlin",
-   17941315
+   18071316
   ],
   [
    "C++",
@@ -161,7 +161,7 @@
     "date": "2026-12-25"
    },
    {
-    "c": 31,
+    "c": 39,
     "day": 26,
     "today": true,
     "date": "2026-12-26"
@@ -178,7 +178,7 @@
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "text": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "fork": false,
-   "stars": 7882,
+   "stars": 7926,
    "language": "Kotlin",
    "topics": [
     "foss",
@@ -207,7 +207,7 @@
    "url": "https://github.com/duxtami/Rapleify",
    "text": "Turn 5G+ into clean 5G on Android — no root, no LSPosed, just Shizuku. Minimal status bar customization",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "Kotlin",
    "topics": [
     "5g",
@@ -265,7 +265,7 @@
    "url": "https://github.com/duxtami/Rapleify",
    "text": "Turn 5G+ into clean 5G on Android — no root, no LSPosed, just Shizuku. Minimal status bar customization",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "Kotlin",
    "topics": [
     "5g",
@@ -357,7 +357,7 @@
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "text": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "fork": false,
-   "stars": 7882,
+   "stars": 7926,
    "language": "Kotlin",
    "topics": [
     "foss",
@@ -1856,7 +1856,7 @@
   },
   {
    "date": "2026-12-26",
-   "c": 31
+   "c": 39
   }
  ]
 }
